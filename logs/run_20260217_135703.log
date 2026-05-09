@@ -1,0 +1,38 @@
+2026-02-17 13:57:03,922 [INFO] __main__: PyTorch version: 2.10.0+cpu
+2026-02-17 13:57:03,922 [INFO] __main__: CUDA available: False
+2026-02-17 13:57:03,922 [INFO] __main__: Mode: TRAIN
+2026-02-17 13:57:03,923 [INFO] __main__: Language pair: hi-en (Hinglish (Hindi-English code-mixed) to English)
+2026-02-17 13:57:03,923 [INFO] __main__: src_lang: hin_Deva | tgt_lang: eng_Latn
+2026-02-17 13:57:03,928 [INFO] data_pipeline: Loading LinCE dataset for language pair: hi-en
+2026-02-17 13:57:07,255 [WARNING] data_pipeline: Could not load from HuggingFace: Dataset scripts are no longer supported, but found lince.py
+2026-02-17 13:57:07,259 [INFO] data_pipeline: Generating synthetic code-mixed dataset for demonstration...
+2026-02-17 13:57:08,103 [INFO] data_pipeline: Preprocessing dataset...
+2026-02-17 14:00:04,789 [INFO] data_pipeline:   train: 800 examples
+2026-02-17 14:00:04,790 [INFO] data_pipeline:   validation: 100 examples
+2026-02-17 14:00:04,792 [INFO] data_pipeline:   test: 100 examples
+2026-02-17 14:00:04,794 [INFO] __main__: Dataset after preprocessing:
+2026-02-17 14:00:04,795 [INFO] __main__:   train: 800 examples
+2026-02-17 14:00:04,981 [INFO] __main__:     Sample — source: 'Aaj ka weather bahut accha hai, let's go for a walk...'
+2026-02-17 14:00:04,985 [INFO] __main__:     Sample — target: 'Today's weather is very nice, let's go for a walk...'
+2026-02-17 14:00:04,985 [INFO] __main__:   validation: 100 examples
+2026-02-17 14:00:04,987 [INFO] __main__:     Sample — source: 'Bachpan mein main bahut naughty tha...'
+2026-02-17 14:00:04,988 [INFO] __main__:     Sample — target: 'I was very naughty in childhood...'
+2026-02-17 14:00:04,989 [INFO] __main__:   test: 100 examples
+2026-02-17 14:00:04,990 [INFO] __main__:     Sample — source: 'Mujhe shopping karna hai, market chaloge...'
+2026-02-17 14:00:04,993 [INFO] __main__:     Sample — target: 'I want to go shopping, will you come to the market...'
+2026-02-17 14:00:04,994 [INFO] data_pipeline: Loading tokenizer: facebook/nllb-200-distilled-600M
+2026-02-17 14:00:04,995 [INFO] data_pipeline:   src_lang: hin_Deva | tgt_lang: eng_Latn
+2026-02-17 14:00:12,611 [INFO] data_pipeline: Tokenizing dataset...
+2026-02-17 14:01:23,280 [INFO] trainer: Using device: cpu
+2026-02-17 14:01:23,280 [INFO] trainer: Loading model: facebook/nllb-200-distilled-600M
+2026-02-17 14:01:45,176 [INFO] trainer: Total parameters: 615,073,792
+2026-02-17 14:01:45,178 [INFO] trainer: Trainable parameters: 615,073,792
+2026-02-17 14:01:45,197 [INFO] trainer: Gradient checkpointing enabled.
+2026-02-17 14:03:37,988 [WARNING] huggingface_hub.file_download: Xet Storage is enabled for this repo, but the 'hf_xet' package is not installed. Falling back to regular HTTP download. For better performance, install the package with: `pip install huggingface_hub[hf_xet]` or `pip install hf_xet`
+2026-02-17 14:04:58,539 [WARNING] trainer: COMET not available. Install with: pip install unbabel-comet
+2026-02-17 14:04:58,540 [INFO] trainer: ============================================================
+2026-02-17 14:04:58,541 [INFO] trainer: Starting Code-Mixed MT Training
+2026-02-17 14:04:58,542 [INFO] trainer:   Model: facebook/nllb-200-distilled-600M
+2026-02-17 14:04:59,342 [INFO] trainer:   Train samples: 800
+2026-02-17 14:04:59,343 [INFO] trainer:   Val samples: 100
+2026-02-17 14:04:59,343 [INFO] trainer: ============================================================
