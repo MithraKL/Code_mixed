@@ -1,0 +1,9 @@
+﻿.venv/
+__pycache__/
+*.pyc
+*.pyo
+logs/
+*.log
+.vscode/
+.DS_Store
+Thumbs.db
